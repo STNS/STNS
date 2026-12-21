@@ -13,7 +13,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
 	github.com/facebookgo/pidfile v0.0.0-20150612191647-f242e2999868
 	github.com/iancoleman/strcase v0.3.0
-	github.com/jpillora/ipfilter v1.5.15
+	github.com/jpillora/ipfilter v1.5.19
 	github.com/labstack/echo/v4 v4.16.6
 	github.com/labstack/gommon v0.5.0
 	github.com/lestrrat/go-server-starter v0.0.0-20180220115249-6ac0b358431b
