@@ -7,7 +7,7 @@ replace github.com/dgrijalva/jwt-go => github.com/golang-jwt/jwt v3.2.0+incompat
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
-	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.26
+	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32
 	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.6.6
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
@@ -36,7 +36,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.19 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.19 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.19 // indirect
-	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.20 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.19 // indirect
